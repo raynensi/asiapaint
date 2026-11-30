@@ -12,16 +12,16 @@ Add your Power BI page screenshots to the screenshots folder using the filenames
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/02cb2fe0-e520-44cb-86c6-c3aec5fb4253" />
 
 2. Performance
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e27fdc0b-35ef-48e0-a72b-c44d486899e4" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f4e5aac6-85c5-451e-8039-6bfef9165805" />
 
 3. Analysis
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9ea47c47-4f68-434b-83e6-1b3d0e25cd8d" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/879182b0-b0dc-41d0-b900-e0e20c25917a" />
 
 4. Dealer
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/3b424535-f111-4ba3-93ab-c96ad713e53f" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/b69ee2d0-0a7b-4750-9bf4-ca9b6d7b6fe1" />
 
 5. Trends
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/ab59e88e-f453-4cb1-bb49-455f685b43bc" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1702d2e2-941f-420b-8800-7f1535bd940c" />
 
 📊 Dashboard Pages & Focus Areas
 Page	What it covers
